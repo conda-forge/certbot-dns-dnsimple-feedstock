@@ -1,5 +1,5 @@
 context:
-  version: "5.10.0"
+  version: "5.11.0"
 
 package:
   name: certbot-dns-dnsimple
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/certbot-dns-dnsimple/certbot_dns_dnsimple-${{ version }}.tar.gz
-  sha256: 85191c8397f1770de934f08ab8e0e0f055d08b538675631ea263decc0ff4ab7a
+  sha256: 12750da8ca04d57e64b6545f45fa00b592187a746664bae4fe0d3da9caf3388d
 
 build:
   noarch: python
